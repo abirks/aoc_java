@@ -21,7 +21,7 @@ public class AdventOfCode2026Day11 implements AocPuzzle {
 
     @Override
     public void load() throws AocLoadException {
-        var input = new AocInput(2026, 11);
+        var input = AocInput.of(this);
     }
 
     @Override

@@ -1,3 +1,6 @@
+/.idea/
+aoc.iml
+
 /input/
 /target/
 config.properties

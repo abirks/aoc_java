@@ -3,7 +3,7 @@ package dk.ablok;
 import dk.ablok.aoc.AocPuzzle;
 import dk.ablok.aoc.exceptions.AocLoadException;
 import dk.ablok.aoc.exceptions.AocSolveException;
-import dk.ablok.aoc2021.AdventOfCode2021Day24;
+import dk.ablok.aoc2026.AdventOfCode2026Day02;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
@@ -12,7 +12,7 @@ public class Main {
     private static final Logger logger = LoggerFactory.getLogger(Main.class);
 
     public static void main(String[] args) throws AocLoadException {
-        AocPuzzle puzzle = new AdventOfCode2021Day24();
+        AocPuzzle puzzle = new AdventOfCode2026Day02();
 
         puzzle.load();
 

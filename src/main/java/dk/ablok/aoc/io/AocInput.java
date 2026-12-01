@@ -1,5 +1,7 @@
 package dk.ablok.aoc.io;
 
+import dk.ablok.aoc.AocDay;
+import dk.ablok.aoc.AocPuzzle;
 import dk.ablok.aoc.exceptions.AocLoadException;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
@@ -23,6 +25,12 @@ public class AocInput {
     private final int year;
     private final int day;
     private final Properties properties;
+
+    static public AocInput of(AocPuzzle solution) throws AocLoadException {
+        var aocDay = solution.getClass().getAnnotation(AocDay.class);
+        assert aocDay != null;
+        return new AocInput(aocDay.year(), aocDay.day());
+    }
 
     public AocInput(int year, int day) throws AocLoadException {
         this.year = year;
