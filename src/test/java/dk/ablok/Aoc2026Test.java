@@ -13,7 +13,7 @@ class Aoc2026Test extends AbstractAocTest {
     @ParameterizedTest
     @CsvSource(value = {
             "2026, 1, 273992372, 100606968",
-            "2026, 2, null, null",
+            "2026, 2, 3362, 5509",
             "2026, 3, null, null",
             "2026, 4, null, null",
             "2026, 5, null, null",
