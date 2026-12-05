@@ -152,6 +152,10 @@ public class AocInput {
         return output;
     }
 
+    public List<String> readSpaceSeparatedList() throws AocLoadException {
+        return Arrays.stream(readFirstLine().split(" ")).toList();
+    }
+
     private Path getFile() throws AocLoadException {
         String inputUrl = String.format((String) properties.get("inputUrlFormat"), year, day);
         String localPath = String.format((String) properties.get("localPathFormat"), year, day);
